@@ -23,10 +23,8 @@ California House Price Prediction/
 │
 ├── app.py
 ├── main.py
+├── main_2.py
 ├── housing.csv
-├── model.pkl
-├── scaler.pkl
-├── encoder.pkl
 └── README.md
 ```
 
